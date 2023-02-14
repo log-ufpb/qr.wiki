@@ -10,10 +10,9 @@ Suppose the average gaps found by algorithms A and B are [250 500 ... 300], and 
 
 #### Normality test
 
-
 Depending on the type of test one wishes to perform, a [normality test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html) might be required. That is the case for parametric tests like the t-test.  For non-parametric tests, such as the [Wilcoxon signed-rank test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html), no assumptions are made on the sample, and the normality test is not necessary.
 
-Although not strictly necessary, one can apply a normality test to confirm the non-normality of the sample and ratify the choice for a non-parametric test.
+Although not strictly necessary, one can apply a normality test to confirm that the sample is not normally distributed and justify the choice of a non-parametric test.
 
 
 ### Example of an article with a significance test
