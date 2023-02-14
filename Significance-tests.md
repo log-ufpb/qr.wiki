@@ -4,11 +4,11 @@ A significance test can be used, for instance, to confirm whether the difference
 
 ### A few tips
 
-- Building the sample
+#### Building the sample
 
 Suppose the average gaps found by algorithms A and B are [250 500 ... 300], and [251 480 ... 350], respectively. Then, the sample, composed of the differences between such values, is [-1 20 ... -50].
 
-- Normality test
+#### Normality test
 
 
 Depending on the type of test one wishes to perform, a [normality test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.normaltest.html) might be required. That is the case for parametric tests like the t-test.  For non-parametric tests, such as the [Wilcoxon signed-rank test](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.wilcoxon.html), no assumptions are made on the sample, and the normality test is not necessary.
