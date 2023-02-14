@@ -1,4 +1,4 @@
 
 1. Statistical analysis
- * [[Significance Tests|Significance Tests]]
+ * [[Significance tests|Significance tests]]
 
