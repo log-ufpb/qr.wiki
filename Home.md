@@ -2,6 +2,7 @@
 2. LaTeX
 3. C++
  * [[Data structures|Data structures]]
+ * [[Useful algorithms|Useful algorithms]]
  * [[Inefficient implementations|Inefficient implementations]]
  * [[Common errors|Common errors]]
 4. Julia
