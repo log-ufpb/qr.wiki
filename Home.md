@@ -5,6 +5,7 @@
  * [[Useful algorithms|Useful algorithms]]
  * [[Inefficient implementations|Inefficient implementations]]
  * [[Common errors|Common errors]]
+ * [[Misc|Misc]]
 4. Julia
 5. CPLEX
 6. Gurobi
