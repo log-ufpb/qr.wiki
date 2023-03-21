@@ -1,36 +1,68 @@
 # Estruturas de dados úteis
 
+***
+
 ### Vector:
+
+**Usados para armazenar um conjunto de elementos de forma sequencial.**
+
+- [Faz parte da STL de C++](https://cplusplus.com/reference/vector/vector/)
+- Complexidade de tempo das principais operações:
+- Implementação: Arrays que podem ser realocados caso ultrapassem um certo tamanho
+   - Inserção de cada elemento ao final do vector $O(1)$
+   - Inserção de cada elemento no meio do vector $O(n)$
+   - Remoção de cada elemento no final do vector $O(1)$
+   - Remoção de cada elemento no meio do vector $O(n)$
+   - Buscar de um elemento $O(n)$
+
+***
 
 ### Priority queues 
 
 **Usadas para armazenar um conjunto de elementos e extrair o valor máximo ou mínimo de forma eficiente.**
 
-- Faz parte da STL de C++,  implementada como max/min heap
-- Complexidade de tempo para inserção de cada elemento $O(\log n)$
-- Complexidade de tempo para remoção de cada elemento $O(\log n)$
-- Complexidade de tempo para buscar o elemento mínimo/máximo $O(1)$
+- [Faz parte da STL de C++](https://cplusplus.com/reference/queue/priority_queue/)
+- Implementação: Max/Min Heap
+- Complexidade de tempo das principais operações:
+  - Inserção de cada elemento $O(\log n)$
+  - Remoção de cada elemento $O(\log n)$
+  - Busca do elemento mínimo/máximo $O(1)$
+
+***
   
 ### Set
 
 **Usados para armazenar elementos sem repetição de forma eficiente.**
 
-- Faz parte da STL de C++, é implementada como Binary Search Trees
-- Complexidade de tempo para inserção de cada elemento $O(\log n)$
-- Complexidade de tempo para remoção de cada elemento $O(\log n)$
-- Complexidade de tempo para buscar o elemento $O(\log n)$
+- [Faz parte da STL de C++](https://cplusplus.com/reference/set/set/)
+- Implementação: Binary Search Trees
+- Complexidade de tempo das principais operações
+  - Inserção de cada elemento: $O(\log n)$
+  - Remoção de cada elemento: $O(\log n)$
+  - Busca de um elemento: $O(\log n)$
+
+***
   
 ### Map
 
 **Usados para manter elementos do tipo `<chave, valor>` sem repetição das chaves de forma eficiente (repetições de valores são possíveis).**
 
-- Faz parte da STL de C++, é implementada como Binary Search Trees
-- Complexidade de tempo para inserção de cada elemento $O(\log n)$
-- Complexidade de tempo para remoção de cada elemento $O(\log n)$
-- Complexidade de tempo para buscar o elemento $O(\log n)$
-  
+- [Faz parte da STL de C++](https://cplusplus.com/reference/map/map/)
+- Implementação: Binary Search Trees
+- Complexidade de tempo das principais operações:
+  - Inserção de cada elemento $O(\log n)$
+  - Remoção de cada elemento $O(\log n)$
+  - Busca de um elemento $O(\log n)$
+
+***
+
 ### Disjoint Set Union
 
+
 - Não faz parte da STL de C++
-  
+
+***
+
 ### Graphs (adjacency list)
+
+- Não faz parte da STL de C++
