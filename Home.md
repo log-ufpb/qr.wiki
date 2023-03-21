@@ -1,7 +1,7 @@
 1. Linux
 2. LaTeX
 3. C++
- * [[Useful libraries|Useful libraries]]
+ * [[Data structures|Data structures]]
  * [[Inefficient implementations|Inefficient implementations]]
  * [[Common errors|Common errors]]
 4. Julia
