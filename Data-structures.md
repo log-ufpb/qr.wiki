@@ -8,7 +8,6 @@
 
 - [Faz parte da STL de C++](https://cplusplus.com/reference/vector/vector/)
 - Complexidade de tempo das principais operações:
-- Implementação: Arrays que podem ser realocados caso ultrapassem um certo tamanho
    - Inserção de cada elemento ao final do vector $O(1)$
    - Inserção de cada elemento no meio do vector $O(n)$
    - Remoção de cada elemento no final do vector $O(1)$
@@ -58,11 +57,22 @@
 
 ### Disjoint Set Union
 
+**Usados para manter elementos do tipo `<chave, valor>` sem repetição das chaves de forma eficiente (repetições de valores são possíveis).**
 
 - Não faz parte da STL de C++
+- Implementação: 
 
 ***
 
 ### Graphs (adjacency list)
 
+**Usados para representar grafos esparsos, pois economizam espaços em memória quando comparadas à outras implementações (e.g., matriz de adjacência)**
+
 - Não faz parte da STL de C++
+- Implementação: vector de vector
+- Implementação: Arrays que podem ser realocados caso ultrapassem um certo tamanho
+   - Inserção de cada elemento ao final do vector $O(1)$
+   - Inserção de cada elemento no meio do vector $O(n)$
+   - Remoção de cada elemento no final do vector $O(1)$
+   - Remoção de cada elemento no meio do vector $O(n)$
+   - Buscar de um elemento $O(n)$
