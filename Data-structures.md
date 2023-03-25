@@ -108,3 +108,66 @@ int main(){
     return 0;
 }
 ```
+
+***
+
+### Graphs (adjacency matrix)
+
+**Usados para representar grafos densos quando precisamos saber se existe um arco entre dois vértices ou o seu custo em grafos ponderados.**
+
+- Não faz parte da STL de C++
+- Implementação: array de arrays ou vector de vector, o importante é que seja uma trix $n \times n$!
+- Complexidade de tempo das principais operações:
+   - Inserção de um arco $O(1)$
+   - Remoção de um arco $O(1)$
+   - Alterar um arco $O(1)$
+   - Buscar se existe um arco entre dois vértices $O(1)$
+   - Buscar o custo de um arco entre dois vértices $O(1)$
+   - Inserir um vértice custa a realocação da matriz para array de arrays ou a inserção do vértice em cada um dos vectors para implementação com vectors
+
+**Exemplo:**
+
+<img src="https://ucarecdn.com/a67cb888-aa0c-424b-8c7f-847e38dd5691/" align="center" width=33% height=33%>
+
+```C++
+#include<cstdio>
+#include<vector>
+using namespace std;
+
+int main(){
+    int total_nodes = 5;
+    int graph_arr[total_nodes][total_nodes] = {
+                                           {0, 3, 0, 7, 8},
+                                           {3, 0, 1, 4, 0},
+                                           {0, 1, 0, 2, 0},
+                                           {7, 4, 2, 0, 3},
+                                           {8, 0, 0, 3, 0}
+                                          };
+
+    // iterate over the vertices
+    for(int i = 0; i < total_nodes; ++i){
+       for(int j = i+1; j < total_nodes; ++j){
+           if(graph_arr[i][j])
+              printf("There is an edge from %d to %d with cost: %d\n", i, j, graph_arr[i][j]);
+        }
+    }
+    printf("\n-----------------------\n\n");
+    vector<vector<int>> graph_vec {
+                                    {0, 3, 0, 7, 8},
+                                    {3, 0, 1, 4, 0},
+                                    {0, 1, 0, 2, 0},
+                                    {7, 4, 2, 0, 3},
+                                    {8, 0, 0, 3, 0}
+                                   };
+
+    // iterate over the vertices
+    for(int i = 0; i < total_nodes; ++i){
+       for(int j = i+1; j < total_nodes; ++j){
+           if(graph_vec[i][j])
+              printf("There is an edge from %d to %d with cost: %d\n", i, j, graph_vec[i][j]);
+        }
+    }
+    return 0;
+}
+```
+
