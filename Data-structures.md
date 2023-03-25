@@ -116,7 +116,7 @@ int main(){
 **Usados para representar grafos densos quando precisamos saber se existe um arco entre dois vértices ou o seu custo em grafos ponderados.**
 
 - Não faz parte da STL de C++
-- Implementação: array de arrays ou vector de vector, o importante é que seja uma trix $n \times n$!
+- Implementação: array de arrays ou vector de vector, o importante é que seja uma trix $n \times n$.
 - Complexidade de tempo das principais operações:
    - Inserção de um arco $O(1)$
    - Remoção de um arco $O(1)$
