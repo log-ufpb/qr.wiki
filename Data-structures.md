@@ -60,10 +60,10 @@
 - Não faz parte da STL de C++
 - Implementação: vectors ou arrays
 - Complexidade de tempo das principais operações:
-   - Criar um set $O(1)$
-   - Unir sets \approx  $O(1)$
-   - Buscar sets de um elemento \approx  $O(1)$
-   - Checar se dois elementos pertencem ao mesmo conjunto \approx  $O(1)$
+   - Criar um conjunto $O(1)$
+   - Unir dois conjuntos $\approx O(1)$
+   - Buscar o conjunto de um element $\approx O(1)$
+   - Checar se dois elementos pertencem ao mesmo conjunto $\approx O(1)$
 ***
 
 **Exemplo:**
