@@ -68,7 +68,7 @@
 
 **Exemplo:**
 
-<img src="https://www.techiedelight.com/wp-content/uploads/Eulerian-Cycle-in-Directed-Graph.png" align="center" width=33% height=33%>
+<img src="https://cp-algorithms.com/data_structures/DSU_example.png" align="center">
 
 # Graphs (adjacency list)
 
