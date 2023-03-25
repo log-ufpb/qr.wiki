@@ -1,8 +1,4 @@
-# Estruturas de dados úteis
-
-***
-
-### Vector:
+# Vector:
 
 **Usados para armazenar um conjunto de elementos de forma sequencial.**
 
@@ -18,7 +14,7 @@
 
 ***
 
-### Priority queues 
+# Priority queues 
 
 **Usadas para armazenar um conjunto de elementos e extrair o valor máximo ou mínimo de forma eficiente.**
 
@@ -31,7 +27,7 @@
 
 ***
   
-### Set
+# Set
 
 **Usados para armazenar elementos sem repetição de forma eficiente.**
 
@@ -44,7 +40,7 @@
 
 ***
   
-### Map
+# Map
 
 **Usados para manter elementos do tipo `<chave, valor>` sem repetição das chaves de forma eficiente (repetições de valores são possíveis).**
 
@@ -66,7 +62,7 @@
 
 ***
 
-### Graphs (adjacency list)
+# Graphs (adjacency list)
 
 **Usados para representar grafos esparsos quando precisamos saber quais arcos tocam um determinado vértice. Essa estrutura de dados é eficiente em espaços de memória quando comparadas à outras implementações (e.g., matriz de adjacência). Além disso, elas podem ser mais eficientes em tempos para algoritmos como breadth-first search e depth-first search.**
 
@@ -111,7 +107,7 @@ int main(){
 
 ***
 
-### Graphs (adjacency matrix)
+# Graphs (adjacency matrix)
 
 **Usados para representar grafos densos quando precisamos saber se existe um arco entre dois vértices ou o seu custo em grafos ponderados.**
 
