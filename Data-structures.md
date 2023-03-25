@@ -53,14 +53,22 @@
 
 ***
 
-### Disjoint Set Union
+# Disjoint Set Union
 
-**Usados para manter elementos do tipo `<chave, valor>` sem repetição das chaves de forma eficiente (repetições de valores são possíveis).**
+**Essa estrutura de dados armazena uma coleção de conjuntos sem sobreposição de elementos dentre eles. Ela proporciona operações eficientes para criar conjuntos, unir conjuntos e saber se dois elementos diferentes pertencem ao mesmo conjunto. Disjoint set union são usadas para implementações eficientes do algoritmo de Kruskal para Minimum Spanning Tree**
 
 - Não faz parte da STL de C++
-- Implementação: 
-
+- Implementação: vectors ou arrays
+- Complexidade de tempo das principais operações:
+   - Criar um set $O(1)$
+   - Unir sets \approx  $O(1)$
+   - Buscar sets de um elemento \approx  $O(1)$
+   - Checar se dois elementos pertencem ao mesmo conjunto \approx  $O(1)$
 ***
+
+**Exemplo:**
+
+<img src="https://www.techiedelight.com/wp-content/uploads/Eulerian-Cycle-in-Directed-Graph.png" align="center" width=33% height=33%>
 
 # Graphs (adjacency list)
 
