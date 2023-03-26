@@ -70,6 +70,130 @@
 
 <img src="https://cp-algorithms.com/data_structures/DSU_example.png" align="center">
 
+```C++
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+class Disjointed_set_union{
+private:
+    struct Element{
+        int root;
+        int rank;
+        
+        Element() = default;
+        Element(int root) : root(root), rank(1){}
+    };
+
+    vector<Element> map;
+public:    
+    Disjointed_set_union(int total_elements){
+        map.resize(total_elements);
+    }
+    
+    void make_set(int value){
+        int last_idx = map.size();
+        Element e;
+        // e.root = value;
+        // e.rank = 1;
+        map[value] = Element(value);
+    }
+    
+    int find(int value){
+        if(map[value].root == value){
+            return value;
+        }
+        return map[value].root = find(map[value].root);
+    }
+    
+    void union_sets(int value_1, int value_2){
+        int root_1 = find(value_1);
+        int root_2 = find(value_2);
+        
+        if (root_1 != root_2){
+            int rank_1 = map[root_1].rank;
+            int rank_2 = map[root_2].rank;
+            
+            if(rank_1 > rank_2){
+                map[root_2].root = root_1;
+            }else if(rank_1 < rank_2){
+                map[root_1].root = root_2;
+            }else{
+                map[root_2].root = root_1;
+                map[root_1].rank++;
+            }
+        }
+    }
+    
+    bool is_same_set(int value_1, int value_2){
+        return find(value_1) == find(value_2);
+    }
+};
+
+int main(){
+    // The elements are from 1 to 4 to match the figure above
+    int max_elements = 5;
+    Disjointed_set_union dsu(max_elements); // Max of elements is 4
+    dsu.make_set(1);
+    dsu.make_set(2);
+    dsu.make_set(3);
+    dsu.make_set(4);
+
+    for(int i = 1; i < max_elements; ++i){
+        for(int j = i+1; j < max_elements; ++j){
+            if (dsu.is_same_set(i, j)){
+                printf("%d and %d are in the same set\n", i, j);
+            }else{
+                printf("%d and %d are not in the same set\n", i, j);
+            }
+        }   
+    }
+    printf("\n ------------- \n\n");
+    
+    dsu.union_sets(1, 2);
+    
+    for(int i = 1; i < max_elements; ++i){
+        for(int j = i+1; j < max_elements; ++j){
+            if (dsu.is_same_set(i, j)){
+                printf("%d and %d are in the same set\n", i, j);
+            }else{
+                printf("%d and %d are not in the same set\n", i, j);
+            }
+        }   
+    }
+    printf("\n ------------- \n\n");
+    
+    dsu.union_sets(3, 4);
+    
+    for(int i = 1; i < max_elements; ++i){
+        for(int j = i+1; j < max_elements; ++j){
+            if (dsu.is_same_set(i, j)){
+                printf("%d and %d are in the same set\n", i, j);
+            }else{
+                printf("%d and %d are not in the same set\n", i, j);
+            }
+        }   
+    }
+    printf("\n ------------- \n\n");
+    
+    dsu.union_sets(1, 3);
+
+    for(int i = 1; i < max_elements; ++i){
+        for(int j = i+1; j < max_elements; ++j){
+            if (dsu.is_same_set(i, j)){
+                printf("%d and %d are in the same set\n", i, j);
+            }else{
+                printf("%d and %d are not in the same set\n", i, j);
+            }
+        }   
+    }
+    return 0;
+}
+```
+
+É possível utilizar `unordered_map` em vez de `vector` para uma implementação mais genérica.
+
 # Graphs (adjacency list)
 
 **Usados para representar grafos esparsos quando precisamos saber quais arcos tocam um determinado vértice. Essa estrutura de dados é eficiente em espaços de memória quando comparadas à outras implementações (e.g., matriz de adjacência). Além disso, elas podem ser mais eficientes em tempos para algoritmos como breadth-first search e depth-first search.**
