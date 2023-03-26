@@ -94,9 +94,6 @@ public:
     
     void make_set(int value){
         int last_idx = map.size();
-        Element e;
-        // e.root = value;
-        // e.rank = 1;
         map[value] = Element(value);
     }
     
