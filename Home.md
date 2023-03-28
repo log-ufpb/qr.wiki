@@ -1,5 +1,6 @@
 1. Linux
 2. LaTeX
+* [[Algorithms|Algorithms]]
 3. C++
  * [[Data structures|Data structures]]
  * [[Useful algorithms|Useful algorithms]]
