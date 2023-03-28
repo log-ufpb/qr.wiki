@@ -113,6 +113,6 @@ int main() {
 }
 \end{lstlisting}
 ```
-<img src="img/eq8.png" width="70%" height="70%">
+<img src="https://github.com/log-ufpb/qr/blob/main/latex/algorithms/eq8.png" width="70%" height="70%">
 
 For showing more minimalist (no syntax highlighting) and simple snippets of code, try the [`verbatim`]([https://www.overleaf.com/learn/latex/Code_Highlighting_with_minted](https://pt.overleaf.com/learn/latex/Code_listing#The_verbatim_environment)) environment. For an alternative to `listings`, try [`minted`](https://pt.overleaf.com/learn/latex/Code_Highlighting_with_minted), which works pretty similarly. Unlike `listings`, however, `minted` package contains pre-made syntax highlighting for most famous programming languages.
