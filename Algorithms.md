@@ -39,7 +39,7 @@ Line \eqref{line:bubbleif} checks if $A'[i]$ is greater than $A'[i+1]$, in which
 ```
 <img src="https://github.com/log-ufpb/qr/blob/main/latex/algorithms/eq6.png" width="70%" height="70%">
 
-In case multiple procedures or functions are used and defined in the same pseudocode, use the `\SetFwFunction` and `\SetKwProg` commands. The former creates a macro for a function with one or more arguments that may be called multiple times through the code. The latter is used if one wishes to create a block of code for each procedure. Both commands were used in the following snippet.
+In case multiple procedures or functions are used and defined in the same pseudocode, use the `\SetFwFunction` and `\SetKwProg` commands. The former creates a macro for a function that may be called multiple times through the code. The latter is used if one wishes to create a block of code for each procedure. Both commands were used in the following snippet.
 
 ```latex
 \begin{algorithm}[ht]
