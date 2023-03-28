@@ -25,7 +25,7 @@ Constraints \eqref{eq:subtourConstraintsTSP} ensure connectivity.
 Finally, constraints \eqref{eq:integralityConstraintsTSP} describe the domain of variables $x_{ij}$
 ```
 
-<img src="img/eq1.png" width="50%" height="50%">
+<img src="latex/equations/eq1.png" width="50%" height="50%">
 
 
 Much of how formulations are actually structured is subject to one's liking. In the previous example, the `&` operator was used to [align equations](https://www.overleaf.com/learn/latex/Aligning_equations_with_amsmath) to the left. The following snippet shows an alternative way to present the same formulation, in such a way that expressions are more evenly distributed, and the objective function is centered. 
