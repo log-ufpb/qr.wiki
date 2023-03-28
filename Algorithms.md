@@ -100,7 +100,7 @@ numbers=left,
 stepnumber=1
 }
 
-...
+% ...
 
 \begin{lstlisting}[style=cplusplusListStyle] 
 // Your First C++ Program
