@@ -37,7 +37,7 @@ Algorithm \ref{alg:bubblesort} describes an implementaiton of Bubble Sort.
 Lines \eqref{line:bubblefor1} and \eqref{line:bubblefor2} iterate through all pairs of elements in $A'$. 
 Line \eqref{line:bubbleif} checks if $A'[i]$ is greater than $A'[i+1]$, in which case these elements are swapped in lines \eqref{line:swap1}--\eqref{line:swap2}.
 ```
-<img src="img/eq6.png" width="70%" height="70%">
+<img src="https://github.com/log-ufpb/qr/blob/main/latex/algorithms/eq6.png" width="70%" height="70%">
 
 In case multiple procedures or functions are used and defined in the same pseudocode, use the `\SetFwFunction` and `\SetKwProg` commands. The former creates a macro for a function with one or more arguments that may be called multiple times through the code. The latter is used if one wishes to create a block of code for each procedure. Both commands were used in the following snippet.
 
@@ -73,7 +73,7 @@ In case multiple procedures or functions are used and defined in the same pseudo
 \end{algorithm}
 ```
 
-<img src="img/eq7.png" width="70%" height="70%">
+<img src="https://github.com/log-ufpb/qr/blob/main/latex/algorithms/eq7.png" width="70%" height="70%">
 
 ## Real code
 
