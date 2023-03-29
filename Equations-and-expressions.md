@@ -1,5 +1,3 @@
-# Equations and expressions
-
 Being able to type mathematical expressions with plain text is one of LateX's greatest features, and makes it well-suited for scientific writing. For instance, adding
 ```latex
 $S = \sum_{i=1}^{m} \left( \sum_{j=1}^{n} \alpha^k x_k + \frac{\log{i}}{i} \right) $
