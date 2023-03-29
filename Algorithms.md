@@ -1,5 +1,3 @@
-# Algorithms
-
 The way an algorithm is presented in scientific writing can highly impact understanding. Fortunately, LaTeX provides routines both for neatly presenting both pseudocode and actual code. For instance, many packages allow writing pseudocode through the [`algorithm`](https://www.overleaf.com/learn/latex/Algorithms) environment. For snippets of code in real programming languages, one may resort to [`minted`](https://pt.overleaf.com/learn/latex/Code_Highlighting_with_minted) or [`verbatim` and `listings`](https://pt.overleaf.com/learn/latex/Code_listing).
 
 ## Pseudocode
