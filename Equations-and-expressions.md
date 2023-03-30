@@ -2,7 +2,9 @@ Being able to write mathematical expressions with plain text is one of LateX's g
 ```latex
 $S = \sum_{i=1}^{m} \left( \sum_{j=1}^{n} \alpha^k x_k + \frac{\log{i}}{i} \right) $
 ```
-to a plain LaTeX file yields the expression $$S = \sum_{i=1}^{m} \left( \sum_{j=1}^{n} \alpha^k x_k + \frac{\log{i}}{i} \right). $$ Frequently used mathematical objects (e.g., matrices, vectors, sets, piecewise functions) can be easily written likewise. For an overall introduction to latex math, refer to [Overleaf guides](https://www.overleaf.com/learn/latex/Mathematical_expressions). 
+to a plain LaTeX file yields the expression $$S = \sum_{i=1}^{m} \left( \sum_{j=1}^{n} \alpha^k x_k + \frac{\log{i}}{i} \right). $$ Frequently used mathematical objects (e.g., matrices, vectors, sets, piecewise functions) can be easily written likewise. 
+
+For an overall introduction to latex math, refer to [Overleaf guides](https://www.overleaf.com/learn/latex/Mathematical_expressions). 
 
 ## Mathematical formulations
 
