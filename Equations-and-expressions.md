@@ -47,7 +47,7 @@ Finally, constraints \eqref{eq:integralityConstraintsTSP} describe the domain of
 <img src="https://github.com/log-ufpb/qr/blob/main/latex/equations/eq2.png" width="70%" height="70%">
 
 
-Further yet, one may opt to use specialized packages designed for specific tasks. One such package is `optidef`, which allows us to write the formulation for optimization problems as in the example below. However, mastering default commands such as `align{}` and `equation{}` is highly recommended, as they give us much more control.
+Further yet, one may opt to use specialized packages. One such package is `optidef`, which allows us to write the formulation for optimization problems as in the example below. However, mastering default commands such as `align{}` and `equation{}` is highly recommended, as they give us much more control.
 
 ```latex
 \usepackage{optidef}
