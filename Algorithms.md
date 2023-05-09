@@ -75,7 +75,7 @@ In case multiple procedures or functions are used and defined in the same pseudo
 
 ## Real code
 
-When it comes to showing real code within the text, the `listings` package is highly recommended, as it works quite well with most programming languages. One may also specify settings such as font size, background colors and framing as they wish. These settings can then be grouped into a "style" so they can be reused through the text, as shown below with the `cplusplusListStyle`.
+When it comes to showing real code within the text, the `listings` package is highly recommended, as it works quite well with most programming languages. One may also specify settings such as font size, background colors and framing as they wish. These settings can then be grouped into a "style" so they can be reused throughout the text, as shown below with the `cplusplusListStyle`.
 
 ```latex
 \usepackage{listings}
