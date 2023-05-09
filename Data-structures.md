@@ -1,72 +1,72 @@
 # Vector:
 
-**Usados para armazenar um conjunto de elementos de forma sequencial.**
+**They store a group of elements, sequentially.**
 
-- [Faz parte da STL de C++](https://cplusplus.com/reference/vector/vector/)
-- Implementação: Arrays que podem ser realocados caso ultrapassem um certo tamanho
-- Complexidade de tempo das principais operações:
-   - Inserção de cada elemento ao final do vector $O(1)$
-   - Inserção de cada elemento no meio do vector $O(n)$
-   - Remoção de cada elemento no final do vector $O(1)$
-   - Remoção de cada elemento no meio do vector $O(n)$
-   - Busca de um elemento pela posição $O(1)$
-   - Busca de um elemento pelo valor $O(n)$
+- [Part of the C++ STL](https://cplusplus.com/reference/vector/vector/)
+- Implementation: Arrays that can be reallocated in case they exceed a specific size.
+- Time complexity for the main operations:
+   - Insertion of elements at the end of the vector: $O(1)$
+   - Insertion of elements in the middle of the vector: $O(n)$
+   - Removal of elements  at the end of the vector: $O(1)$
+   - Removal of elements in the middle of the vector: $O(n)$
+   - Search for an element in a certain position: $O(1)$
+   - Search for an element with a certain value: $O(n)$
 
 ***
 
 # Priority queues 
 
-**Usadas para armazenar um conjunto de elementos e extrair o valor máximo ou mínimo de forma eficiente.**
+**They store a group of elements sequentially, and efficiently obtain its maximum or minimum value.**
 
-- [Faz parte da STL de C++](https://cplusplus.com/reference/queue/priority_queue/)
-- Implementação: Max/Min Heap
-- Complexidade de tempo das principais operações:
-  - Inserção de cada elemento $O(\log n)$
-  - Remoção de cada elemento $O(\log n)$
-  - Busca do elemento mínimo/máximo $O(1)$
+- [Part of the C++ STL](https://cplusplus.com/reference/queue/priority_queue/)
+- Implementation: Max/Min Heap
+- Time complexity for the main operations:
+  - Insertion of any element: $O(\log n)$
+  - Removal of any element: $O(\log n)$
+  - Search for the maximum/minimum value: $O(1)$
 
 ***
   
 # Set
 
-**Usados para armazenar elementos sem repetição de forma eficiente.**
+**They efficiently store a group of non-repeating elements.**
 
-- [Faz parte da STL de C++](https://cplusplus.com/reference/set/set/)
-- Implementação: Binary Search Trees
-- Complexidade de tempo das principais operações
-  - Inserção de cada elemento: $O(\log n)$
-  - Remoção de cada elemento: $O(\log n)$
-  - Busca de um elemento pelo valor: $O(\log n)$
+- [Part of the C++ STL](https://cplusplus.com/reference/set/set/)
+- Implementation: Binary Search Trees
+- Time complexity for the main operations:
+  - Insertion of any element: $O(\log n)$
+  - Removal of any element: $O(\log n)$
+  - Search for an element with a certain value: $O(\log n)$
 
 ***
   
 # Map
 
-**Usados para manter elementos do tipo `<chave, valor>` sem repetição das chaves de forma eficiente (repetições de valores são possíveis).**
+**They store elements of type `<key, value>` efficiently avoiding key repetition (repetition of values is possible).**
 
-- [Faz parte da STL de C++](https://cplusplus.com/reference/map/map/)
-- Implementação: Binary Search Trees
-- Complexidade de tempo das principais operações:
-  - Inserção de cada elemento $O(\log n)$
-  - Remoção de cada elemento $O(\log n)$
-  - Busca de um elemento pela chave $O(\log n)$
+- [Part of the C++ STL](https://cplusplus.com/reference/map/map/)
+- Implementation: Binary Search Trees
+- Time complexity for the main operations:
+  - Insertion of any element: $O(\log n)$
+  - Removal of any element: $O(\log n)$
+  - Search for an element with a certain key: $O(\log n)$
 
 ***
 
 # Disjoint Set Union
 
-**Essa estrutura de dados armazena uma coleção de conjuntos sem sobreposição de elementos dentre eles. Ela proporciona operações eficientes para criar conjuntos, unir conjuntos e saber se dois elementos diferentes pertencem ao mesmo conjunto. Disjoint set union são usadas para implementações eficientes do algoritmo de Kruskal para Minimum Spanning Tree**
+**This data structure stores a collection of sets without element overlap. It allows for efficient operations to create and join sets, as well as checking if two elements are part of the same set. Disjoint Set Union is used in efficient implementations of the Kruskal algorithm for finding the Minimum Spanning Tree of a graph.**
 
-- Não faz parte da STL de C++
-- Implementação: vectors ou arrays
-- Complexidade de tempo das principais operações:
-   - Criar um conjunto $O(1)$
-   - Unir dois conjuntos $\approx O(1)$
-   - Buscar o conjunto de um element $\approx O(1)$
-   - Checar se dois elementos pertencem ao mesmo conjunto $\approx O(1)$
+- Not a part of the C++ STL
+- Implementation: Vectors or Arrays
+- Time complexity for the main operations:
+   - Create a set: $O(1)$
+   - Join two sets: $\approx O(1)$
+   - Search for a set of a certain element: $\approx O(1)$
+   - Check if two elements are part of the same set: $\approx O(1)$
 ***
 
-**Exemplo:**
+**Example:**
 
 <img src="https://cp-algorithms.com/data_structures/DSU_example.png" align="center">
 
@@ -129,7 +129,7 @@ public:
 };
 
 int main(){
-    // The elements are from 1 to 4 to match the figure above
+    // The elements are numbered from 1 to 4 to match the figure above
     int max_elements = 5;
     Disjointed_set_union dsu(max_elements); // Max of elements is 4
     dsu.make_set(1);
@@ -189,20 +189,20 @@ int main(){
 }
 ```
 
-É possível utilizar `unordered_map` em vez de `vector` para uma implementação mais genérica.
+It is possible to use `unordered_map` instead of `vector` for a more general implementation.
 
 # Graphs (adjacency list)
 
-**Usados para representar grafos esparsos quando precisamos saber quais arcos tocam um determinado vértice. Essa estrutura de dados é eficiente em espaços de memória quando comparadas à outras implementações (e.g., matriz de adjacência). Além disso, elas podem ser mais eficientes em tempos para algoritmos como breadth-first search e depth-first search.**
+**They represent sparse graphs when it is necessary to know which arcs touch a certain vertex. This data structure is efficient in memory spaces when compared to other implementations (e.g., adjacency matrix). Moreover, they can be more efficient, time-wise, for algorithms such as breadth-first search and depth-first search.**
 
-- Não faz parte da STL de C++
-- Implementação: vector de vector!
-- Complexidade de tempo das principais operações:
-   - Inserção de cada elemento ao final do vector $O(1)$
-   - Remoção de cada elemento no final do vector $O(1)$
-   - Buscar se existe um arco entre dois vértices $O(n)$
+- Not a part of the C++ STL
+- Implementation: Vector of vectors
+- Time complexity for the main operations:
+   - Insertion of elements at the end of the vector: $O(1)$
+   - Removal of elements  at the end of the vector: $O(1)$
+   - Check the existence of an arc between any two vertices: $O(n)$
 
-**Exemplo:**
+**Example:**
 
 <img src="https://www.techiedelight.com/wp-content/uploads/Eulerian-Cycle-in-Directed-Graph.png" align="center" width=33% height=33%>
 
@@ -238,19 +238,19 @@ int main(){
 
 # Graphs (adjacency matrix)
 
-**Usados para representar grafos densos quando precisamos saber se existe um arco entre dois vértices ou o seu custo em grafos ponderados.**
+**They represent dense graphs when it is necessary to know if there is an arc between any two vertices or its cost in weighted graphs.**
 
-- Não faz parte da STL de C++
-- Implementação: array de arrays ou vector de vector, o importante é que seja uma trix $n \times n$.
-- Complexidade de tempo das principais operações:
-   - Inserção de um arco $O(1)$
-   - Remoção de um arco $O(1)$
-   - Alterar um arco $O(1)$
-   - Buscar se existe um arco entre dois vértices $O(1)$
-   - Buscar o custo de um arco entre dois vértices $O(1)$
-   - Inserir um vértice custa a realocação da matriz para array de arrays ou a inserção do vértice em cada um dos vectors para implementação com vectors
+- Not a part of the C++ STL
+- Implementation: Array of arrays or vector of vectors. It is important it is a matrix $n \times n$.
+- Time complexity for the main operations:
+   - Insertion of an arc: $O(1)$
+   - Removal of an arc: $O(1)$
+   - Changing an arc: $O(1)$
+   - Check the existence of an arc between any two vertices: $O(1)$
+   - Obtain the cost of an arc between any two vertices: $O(1)$
+   - Insertion of a vertex costs the same as a matrix reallocation for an array of arrays or the vertex insertion in each vector when implementing this structure as a vector of vectors.
 
-**Exemplo:**
+**Example:**
 
 <img src="https://ucarecdn.com/a67cb888-aa0c-424b-8c7f-847e38dd5691/" align="center" width=33% height=33%>
 
