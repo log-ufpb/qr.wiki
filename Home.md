@@ -1,24 +1,22 @@
 1. Linux
 2. LaTeX
-* [[Algorithms|Algorithms]]
-* [[Equations|Equations and expressions]]
+* [Algorithms](algorithms)
+* [Equations](equations)
 3. C++
- * [[Data structures|Data structures]]
- * [[Useful algorithms|Useful algorithms]]
- * [[Inefficient implementations|Inefficient implementations]]
- * [[Common errors|Common errors]]
- * [[Misc|Misc]]
+ * [Data structures](data-structures)
+ * [Useful algorithms](useful-algorithms)
+ * [Common errors](common-errors)
+ * [Misc](misc)
 4. Julia
 5. CPLEX
 6. Gurobi
-7. Regular expressions
+7. [Regular expressions](regex)
 8. Git and Github
 9. Location and routing services
  * Google Maps
  * HERE
  * OSRM
 10. Statistical analysis
- * [[Significance tests|Significance tests]]
+ * [Significance tests](significance-tests)
 11. Articles and implementations
 12. Writing tips
-
