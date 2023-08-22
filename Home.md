@@ -1,6 +1,4 @@
-<img src="https://github.com/log-ufpb/qr/blob/main/logos/log.png"
-    alt="LOG logo"
-    style="width:30%; height:30%; align:center">
+![LOG logo](https://github.com/log-ufpb/qr/blob/main/logos/log.png)
 
 1. Linux
 2. LaTeX
